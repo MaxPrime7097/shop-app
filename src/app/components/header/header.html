@@ -1,0 +1,16 @@
+<header class="header">
+  <h1 class="header__logo">SHOP</h1>
+
+  <button class="burger" (click)="toggleMenu()">☰</button>
+
+  @if (isMenuOpen || !isMobile) {
+    <nav class="menu__nav">
+      <ul class="menu__navitems">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  }
+</header>

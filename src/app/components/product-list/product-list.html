@@ -1,0 +1,5 @@
+<div class="product-list">
+  @for (product of products; track product.id) {
+    <app-product-item class="product-item" [product]="product"></app-product-item>
+  }
+</div>
