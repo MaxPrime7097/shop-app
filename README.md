@@ -1,59 +1,39 @@
-# ShopApp
+# Shop App — Boutique en ligne
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.1.
+> Application e-commerce de présentation de produits.
+> Projet réalisé dans le cadre d'Angular Talent Lab 2026.
 
-## Development server
+## Captures d'écran
 
-To start a local development server, run:
+### Desktop
+![Desktop screenshot](./screenshots/desktop.png)
 
-```bash
-ng serve
-```
+### Mobile
+![Mobile screenshot](./screenshots/mobile.png)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Technologies utilisées
+  - Angular 22.0.1 - TypeScript 5.9+ - npm 11.17.0
 
-## Code scaffolding
+## Fonctionnalités
+  - ✅ Layout responsive (Desktop / Tablette / Mobile)
+  - ✅ Menu burger mobile
+  - ✅ Liste de produits avec prix soldé et prix barré
+  - ✅ Carte produit avec catégories, description et date d'ajout
+  - ✅ Modal de détail produit
+  - ✅ Système de favoris
+  - ✅ Footer multi-colonnes
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Lancer le projet en local
 
 ```bash
-ng build
+git clone https://github.com/[VOTRE_USERNAME]/shop-app.git
+cd shop-app
+npm install
+npm start --open
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Ouvrir [http://localhost:4200](http://localhost:4200).
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Auteur
+ATL 2026 — Projet individuel — Shop App
+Nlend Max — Apprenant Angular Talent Lab 2026 — Cohorte Douala
