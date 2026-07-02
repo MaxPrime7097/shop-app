@@ -1,4 +1,4 @@
-import { Component, HostListener, inject, PLATFORM_ID } from '@angular/core';
+import { Component, HostListener, inject, input, PLATFORM_ID } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 
 @Component({
@@ -22,4 +22,6 @@ export class Header {
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
   }
+
+  favoritesCount = input(0);
 }

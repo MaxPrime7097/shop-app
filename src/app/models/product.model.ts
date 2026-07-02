@@ -1,6 +1,11 @@
-export interface Product {
-  id: number;
-  name: string;
-  price: string;
-  image: string;
-}
+export interface Product { 
+  id: number; 
+  name: string; 
+  description: string; 
+  soldPrice: number; 
+  regularPrice: number; 
+  imageUrl: string; 
+  createdAt: Date; 
+  updatedAt?: Date;          
+  categories: string[];    
+} 

@@ -1,0 +1,30 @@
+<div class="modal-overlay" (click)="onClose()"></div>
+
+<div class="modal">
+  <div class="modal__image">
+    <img [src]="product()?.imageUrl" [alt]="product()?.name">
+  </div>
+
+  <div class="modal__details">
+    <h2 class="modal__name">{{ product()?.name }}</h2>
+    <p class="modal__description">{{ product()?.description }}</p>
+
+    <div class="modal__categories">
+      @for (cat of product()?.categories; track cat) {
+        <span class="badge">{{ cat }}</span>
+      }
+    </div>
+
+    <div class="modal__actions">
+      <div class="modal__prices">
+        <span class="modal__price--sold">{{ product()?.soldPrice | currency:'XAF':'symbol' }}</span>
+        <span class="modal__price--regular">{{ product()?.regularPrice | currency:'XAF':'symbol' }}</span>
+      </div>
+      <p class="modal__date">Added {{ product()?.createdAt | date:'dd/MM/yyyy' }}</p>
+      <div class="modal__buttons">
+        <button class="btn btn--favorite" (click)="onAddToFavorites()">❤ Ajouter aux favoris</button>
+        <button class="btn btn--close" (click)="onClose()">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>

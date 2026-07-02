@@ -36,7 +36,7 @@ header{
 }
 
 .menu__nav li {
-    margin: 25px;
+    margin: 15px;
 }
 
 .menu__nav a{
@@ -47,6 +47,12 @@ header{
 }
 
 .menu__nav a:hover{
+    color: greenyellow;
+}
+
+.favorites {
+    font-size: 1.5rem;
+    margin-right: 2rem;
     color: greenyellow;
 }
 
@@ -66,8 +72,17 @@ header{
         padding: 1rem 2rem;
     }
 
+    .header__logo {
+        margin: 0;
+    }
+
     .burger {
         display: block;
+    }
+
+    .favorites {
+        margin: 1rem 0;
+        font-size: 1rem;
     }
 
     .menu__nav {

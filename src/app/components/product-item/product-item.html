@@ -1,10 +1,20 @@
-<div class="card">
+<div class="card" (click)="onProductClick()">
   <a href="#">
-    <img [src]="product().image" [alt]="product().name">
-    <div class="card__body">
-      <h3>{{ product().name }}</h3>
-      <p class="card__price">{{ product().price }}</p>
-      <button class="card__btn">Add to cart</button>
-    </div>
+    <img [src]="product().imageUrl" [alt]="product().name">
   </a>
+  <div class="card__body">
+    <h3>{{ product()?.name }}</h3>
+    <p class="card__description">{{ product()?.description }}</p>
+    <div class="card__categories">
+      @for (cat of product()?.categories; track cat) {
+        <span class="badge">{{ cat }}</span>
+      }
+    </div>
+    <div class="card__prices">
+      <span class="card__price--sold">{{ product()?.soldPrice | currency:'XAF':'symbol' }}</span>
+      <span class="card__price--regular">{{ product()?.regularPrice | currency:'XAF':'symbol' }}</span>
+    </div>
+    <p class="card__date">Added {{ product()?.createdAt | date:'dd/MM/yyyy' }}</p>
+    <button class="card__btn">Add to cart</button>
+  </div>
 </div>
